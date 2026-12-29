@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+
+# Application data
+uploads/
+*.log
+*.db
+*.sqlite3
+
+# ML model cache
+.cache/
+model_cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
