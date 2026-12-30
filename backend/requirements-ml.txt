@@ -1,0 +1,6 @@
+# Optional CPU-only semantic embedding dependencies.
+# Install ONLY on machines with sufficient RAM (4+ GiB recommended) and disk space (2+ GiB free).
+# For zero-cost / lean deployments, the built-in baseline engine (skills + TF-IDF) works without these.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.4.0
+sentence-transformers>=3.0.0

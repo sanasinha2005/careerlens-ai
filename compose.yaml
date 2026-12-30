@@ -1,0 +1,103 @@
+# Local development infrastructure (and optional full-stack Docker profile)
+# Existing mysql_data volume is preserved. Run `docker compose up -d mysql` for DB only,
+# or `docker compose --profile async up -d` to also run RabbitMQ, Redis, and the Celery worker.
+
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: careerlens-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+    ports:
+      - "127.0.0.1:${MYSQL_PORT:-3307}:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost --silent"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  rabbitmq:
+    image: rabbitmq:3.13-management-alpine
+    container_name: careerlens-rabbitmq
+    profiles: ["async", "full"]
+    restart: unless-stopped
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_DEFAULT_USER:-careerlens}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_DEFAULT_PASS:-careerlens_dev_pass}
+    ports:
+      - "127.0.0.1:5672:5672"
+      - "127.0.0.1:15672:15672"
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 15s
+      timeout: 15s
+      retries: 10
+      start_period: 90s
+
+  redis:
+    image: redis:7.4-alpine
+    container_name: careerlens-redis
+    profiles: ["async", "full"]
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+
+  worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: careerlens-worker
+    profiles: ["async", "full"]
+    restart: unless-stopped
+    command: ["celery", "-A", "app.workers.celery_app:celery_app", "worker", "--loglevel=info", "--concurrency=1", "-Q", "careerlens.analysis"]
+    environment:
+      ENVIRONMENT: development
+      DB_HOST: mysql
+      DB_PORT: 3306
+      DB_NAME: ${MYSQL_DATABASE}
+      DB_USER: ${MYSQL_USER}
+      DB_PASSWORD: ${MYSQL_PASSWORD}
+      UPLOAD_DIR: /data/uploads
+      CELERY_BROKER_URL: amqp://${RABBITMQ_DEFAULT_USER:-careerlens}:${RABBITMQ_DEFAULT_PASS:-careerlens_dev_pass}@rabbitmq:5672//
+      REDIS_URL: redis://redis:6379/0
+      MATCHING_MODE: ${MATCHING_MODE:-auto}
+      MODEL_CACHE_DIR: /data/model_cache
+    volumes:
+      - ./uploads:/data/uploads
+      - model_cache:/data/model_cache
+    depends_on:
+      mysql:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "celery -A app.workers.celery_app:celery_app inspect ping --timeout 5 | grep -q pong"]
+      interval: 30s
+      timeout: 25s
+      retries: 3
+      start_period: 60s
+
+volumes:
+  mysql_data:
+  rabbitmq_data:
+  redis_data:
+  model_cache:

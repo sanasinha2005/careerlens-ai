@@ -1,0 +1,962 @@
+[
+  {
+    "canonical_name": "Python",
+    "category": "Languages",
+    "aliases": ["python", "python3", "python 3", "py"],
+    "resource_url": "https://docs.python.org/3/",
+    "effort": "6-10 hours",
+    "learn_tip": "Review Python data structures, type hints, comprehensions, async/await, and virtual environments, then build a small CLI or API script.",
+    "questions": [
+      "How do Python generators differ from lists in memory usage and execution flow?",
+      "Explain the GIL and when you would use multiprocessing vs asyncio in Python."
+    ]
+  },
+  {
+    "canonical_name": "TypeScript",
+    "category": "Languages",
+    "aliases": ["typescript", "ts"],
+    "resource_url": "https://www.typescriptlang.org/docs/",
+    "effort": "4-8 hours",
+    "learn_tip": "Practice strict typing, discriminated unions, generics, and utility types in an existing React or Node project.",
+    "questions": [
+      "What is the difference between `interface` and `type` in TypeScript?",
+      "How do generics and `unknown` improve type safety compared to `any`?"
+    ]
+  },
+  {
+    "canonical_name": "JavaScript",
+    "category": "Languages",
+    "aliases": ["javascript", "ecmascript", "es6", "es2020", "vanilla js", "js"],
+    "resource_url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "effort": "5-8 hours",
+    "learn_tip": "Solidify closures, promises, the event loop, async/await, and modern array methods.",
+    "questions": [
+      "Walk through how the JavaScript event loop schedules microtasks vs macrotasks.",
+      "Explain closures and give a practical example where they are useful."
+    ]
+  },
+  {
+    "canonical_name": "Java",
+    "category": "Languages",
+    "aliases": ["java", "java 17", "java 21", "jdk", "jvm"],
+    "resource_url": "https://docs.oracle.com/en/java/",
+    "effort": "8-12 hours",
+    "learn_tip": "Focus on collections, streams, concurrency basics, exception handling, and memory management on the JVM.",
+    "questions": [
+      "How does HashMap work internally in Java, including collision handling?",
+      "What are the differences between checked and unchecked exceptions?"
+    ]
+  },
+  {
+    "canonical_name": "C++",
+    "category": "Languages",
+    "aliases": ["c++", "cpp", "c++17", "c++20"],
+    "resource_url": "https://en.cppreference.com/w/",
+    "effort": "8-14 hours",
+    "learn_tip": "Review RAII, smart pointers, move semantics, STL containers, and const-correctness.",
+    "questions": [
+      "Explain RAII and how `unique_ptr` and `shared_ptr` prevent memory leaks.",
+      "What problem do move semantics solve in modern C++?"
+    ]
+  },
+  {
+    "canonical_name": "C#",
+    "category": "Languages",
+    "aliases": ["c#", "csharp", "c-sharp"],
+    "resource_url": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+    "effort": "6-10 hours",
+    "learn_tip": "Practice LINQ, async/await tasks, dependency injection, and nullable reference types.",
+    "questions": [
+      "How do `IEnumerable` and `IQueryable` differ when querying a database?",
+      "Explain how async/await works under the hood in C#."
+    ]
+  },
+  {
+    "canonical_name": "Go",
+    "category": "Languages",
+    "aliases": ["golang", "go lang", "go"],
+    "resource_url": "https://go.dev/doc/",
+    "effort": "6-10 hours",
+    "learn_tip": "Learn goroutines, channels, interfaces, context cancellation, and idiomatic error handling.",
+    "questions": [
+      "How do goroutines differ from OS threads, and how do you avoid goroutine leaks?",
+      "When would you use buffered vs unbuffered channels in Go?"
+    ]
+  },
+  {
+    "canonical_name": "Rust",
+    "category": "Languages",
+    "aliases": ["rust", "rustlang"],
+    "resource_url": "https://doc.rust-lang.org/book/",
+    "effort": "10-16 hours",
+    "learn_tip": "Work through ownership, borrowing, lifetimes, enums, and Result/Option error handling.",
+    "questions": [
+      "Explain Rust's ownership and borrowing rules and what bugs they prevent.",
+      "How do lifetimes work when returning references from functions?"
+    ]
+  },
+  {
+    "canonical_name": "SQL",
+    "category": "Databases",
+    "aliases": ["sql", "structured query language", "t-sql", "pl/sql"],
+    "resource_url": "https://dev.mysql.com/doc/",
+    "effort": "4-8 hours",
+    "learn_tip": "Practice joins, window functions, CTEs, indexing strategies, and reading EXPLAIN query plans.",
+    "questions": [
+      "How do `INNER JOIN`, `LEFT JOIN`, and window functions differ in reporting queries?",
+      "How would you diagnose and optimize a slow SQL query?"
+    ]
+  },
+  {
+    "canonical_name": "R",
+    "category": "Languages",
+    "aliases": ["r programming", "r language", "rstudio", "tidyverse"],
+    "resource_url": "https://www.r-project.org/about.html",
+    "effort": "5-8 hours",
+    "learn_tip": "Focus on data frames, dplyr pipelines, ggplot2 visualizations, and statistical testing.",
+    "questions": [
+      "How do you handle missing values and grouped aggregations with tidyverse?",
+      "When would you choose R over Python for an analysis workflow?"
+    ]
+  },
+  {
+    "canonical_name": "PHP",
+    "category": "Languages",
+    "aliases": ["php", "php8", "laravel"],
+    "resource_url": "https://www.php.net/docs.php",
+    "effort": "5-8 hours",
+    "learn_tip": "Review modern typed PHP, Composer autoloading, PDO prepared statements, and MVC routing.",
+    "questions": [
+      "How do prepared statements prevent SQL injection in PHP applications?",
+      "Explain how Composer manages autoloading and dependencies."
+    ]
+  },
+  {
+    "canonical_name": "Kotlin",
+    "category": "Languages",
+    "aliases": ["kotlin"],
+    "resource_url": "https://kotlinlang.org/docs/home.html",
+    "effort": "6-9 hours",
+    "learn_tip": "Review null safety, data classes, coroutines, and extension functions.",
+    "questions": [
+      "How does Kotlin enforce null safety at compile time?",
+      "What advantages do coroutines offer over callback-based concurrency?"
+    ]
+  },
+  {
+    "canonical_name": "Swift",
+    "category": "Languages",
+    "aliases": ["swift", "swiftui"],
+    "resource_url": "https://www.swift.org/documentation/",
+    "effort": "6-9 hours",
+    "learn_tip": "Study optionals, value vs reference types, protocol-oriented programming, and async/await.",
+    "questions": [
+      "When should you prefer a struct over a class in Swift?",
+      "How do optionals and `guard let` improve safety?"
+    ]
+  },
+  {
+    "canonical_name": "HTML",
+    "category": "Frontend",
+    "aliases": ["html", "html5", "semantic html"],
+    "resource_url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+    "effort": "2-4 hours",
+    "learn_tip": "Practice semantic landmarks, accessible form labeling, and ARIA roles only where needed.",
+    "questions": [
+      "Why does semantic HTML matter for accessibility and SEO?",
+      "How do you make a custom interactive dialog keyboard accessible?"
+    ]
+  },
+  {
+    "canonical_name": "CSS",
+    "category": "Frontend",
+    "aliases": ["css", "css3", "flexbox", "css grid", "sass", "scss"],
+    "resource_url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+    "effort": "3-6 hours",
+    "learn_tip": "Master Flexbox, CSS Grid, responsive breakpoints, specificity, and layout debugging.",
+    "questions": [
+      "When do you choose Flexbox vs CSS Grid for a layout?",
+      "Explain CSS specificity and how to keep styles maintainable."
+    ]
+  },
+  {
+    "canonical_name": "React",
+    "category": "Frontend",
+    "aliases": ["react", "reactjs", "react.js"],
+    "resource_url": "https://react.dev/learn",
+    "effort": "6-10 hours",
+    "learn_tip": "Build reusable components with hooks, lifted state, data fetching cleanup, and memoization where measured.",
+    "questions": [
+      "How do `useEffect` dependencies work, and how do you avoid infinite loops?",
+      "How would you structure state management for a medium-sized React app?"
+    ]
+  },
+  {
+    "canonical_name": "Next.js",
+    "category": "Frontend",
+    "aliases": ["next.js", "nextjs"],
+    "resource_url": "https://nextjs.org/docs",
+    "effort": "5-8 hours",
+    "learn_tip": "Understand the App Router, Server vs Client Components, data caching, and static vs dynamic rendering.",
+    "questions": [
+      "When should a component be a Server Component vs a Client Component?",
+      "Compare SSR, SSG, and CSR trade-offs for user-facing web apps."
+    ]
+  },
+  {
+    "canonical_name": "Vue.js",
+    "category": "Frontend",
+    "aliases": ["vue", "vue.js", "vuejs", "nuxt", "nuxt.js"],
+    "resource_url": "https://vuejs.org/guide/introduction.html",
+    "effort": "5-8 hours",
+    "learn_tip": "Learn the Composition API, reactivity with ref/reactive, computed properties, and Pinia.",
+    "questions": [
+      "How does Vue's Composition API compare to the Options API?",
+      "What is the difference between `computed` and `watch`?"
+    ]
+  },
+  {
+    "canonical_name": "Angular",
+    "category": "Frontend",
+    "aliases": ["angular", "angularjs"],
+    "resource_url": "https://angular.dev/overview",
+    "effort": "6-10 hours",
+    "learn_tip": "Review standalone components, RxJS observables, dependency injection, and reactive forms.",
+    "questions": [
+      "How do RxJS observables differ from promises in Angular services?",
+      "Explain Angular change detection strategies."
+    ]
+  },
+  {
+    "canonical_name": "Tailwind CSS",
+    "category": "Frontend",
+    "aliases": ["tailwind", "tailwindcss", "tailwind css"],
+    "resource_url": "https://tailwindcss.com/docs",
+    "effort": "2-4 hours",
+    "learn_tip": "Practice building responsive layouts, consistent spacing scales, and accessible focus states with utility classes.",
+    "questions": [
+      "How do you keep Tailwind CSS markup readable and consistent across a team?",
+      "How does Tailwind handle responsive design and dark mode?"
+    ]
+  },
+  {
+    "canonical_name": "Redux",
+    "category": "Frontend",
+    "aliases": ["redux", "redux toolkit", "rtk"],
+    "resource_url": "https://redux-toolkit.js.org/introduction/getting-started",
+    "effort": "4-6 hours",
+    "learn_tip": "Practice slices, selectors, and async thunks in Redux Toolkit.",
+    "questions": [
+      "When is Redux warranted compared to React Context or server-state libraries?",
+      "How does Redux Toolkit simplify immutable state updates?"
+    ]
+  },
+  {
+    "canonical_name": "Vite",
+    "category": "Frontend",
+    "aliases": ["vite"],
+    "resource_url": "https://vite.dev/guide/",
+    "effort": "1-3 hours",
+    "learn_tip": "Understand dev server proxying, environment variable exposure rules (`VITE_*`), and production builds.",
+    "questions": [
+      "Why is Vite's dev server faster than traditional bundling approaches?",
+      "Why must secrets never be placed in `VITE_*` environment variables?"
+    ]
+  },
+  {
+    "canonical_name": "FastAPI",
+    "category": "Backend",
+    "aliases": ["fastapi", "fast api"],
+    "resource_url": "https://fastapi.tiangolo.com/",
+    "effort": "4-8 hours",
+    "learn_tip": "Build CRUD endpoints with Pydantic schemas, dependency injection, OpenAPI docs, and error handlers.",
+    "questions": [
+      "How does FastAPI dependency injection help with database sessions and authentication?",
+      "When should a FastAPI endpoint use `def` vs `async def`?"
+    ]
+  },
+  {
+    "canonical_name": "Django",
+    "category": "Backend",
+    "aliases": ["django", "drf", "django rest framework"],
+    "resource_url": "https://docs.djangoproject.com/",
+    "effort": "6-10 hours",
+    "learn_tip": "Review ORM queries (`select_related`/`prefetch_related`), migrations, serializers, and permissions.",
+    "questions": [
+      "How do you prevent the N+1 query problem in Django ORM?",
+      "How do Django middleware and DRF permissions interact in a request lifecycle?"
+    ]
+  },
+  {
+    "canonical_name": "Flask",
+    "category": "Backend",
+    "aliases": ["flask"],
+    "resource_url": "https://flask.palletsprojects.com/",
+    "effort": "3-6 hours",
+    "learn_tip": "Structure an app with blueprints, application factories, and request validation.",
+    "questions": [
+      "Why is the application factory pattern useful in Flask?",
+      "How do Flask blueprints help organize larger services?"
+    ]
+  },
+  {
+    "canonical_name": "Node.js",
+    "category": "Backend",
+    "aliases": ["node.js", "nodejs", "node js"],
+    "resource_url": "https://nodejs.org/en/docs",
+    "effort": "5-8 hours",
+    "learn_tip": "Practice building HTTP APIs, streams, environment validation, and graceful shutdown handling.",
+    "questions": [
+      "How does Node.js handle concurrent I/O on a single main thread?",
+      "How do you avoid blocking the event loop in a production Node.js API?"
+    ]
+  },
+  {
+    "canonical_name": "Express.js",
+    "category": "Backend",
+    "aliases": ["express", "express.js", "expressjs"],
+    "resource_url": "https://expressjs.com/",
+    "effort": "3-5 hours",
+    "learn_tip": "Master router composition, error-handling middleware, and request validation.",
+    "questions": [
+      "How does middleware ordering affect request and error handling in Express?",
+      "How do you handle async errors cleanly in Express routes?"
+    ]
+  },
+  {
+    "canonical_name": "Spring Boot",
+    "category": "Backend",
+    "aliases": ["spring boot", "spring", "spring mvc", "spring security"],
+    "resource_url": "https://docs.spring.io/spring-boot/",
+    "effort": "8-12 hours",
+    "learn_tip": "Review dependency injection, JPA repositories, transaction boundaries, and controller advice.",
+    "questions": [
+      "How does `@Transactional` work in Spring Boot and what are common pitfalls?",
+      "Explain auto-configuration in Spring Boot."
+    ]
+  },
+  {
+    "canonical_name": ".NET",
+    "category": "Backend",
+    "aliases": [".net", "dotnet", "asp.net", "asp.net core", ".net core"],
+    "resource_url": "https://learn.microsoft.com/en-us/dotnet/",
+    "effort": "8-12 hours",
+    "learn_tip": "Practice ASP.NET Core Web APIs, dependency injection lifetimes, and Entity Framework Core.",
+    "questions": [
+      "Compare Transient, Scoped, and Singleton dependency injection lifetimes in .NET.",
+      "How do middleware pipelines work in ASP.NET Core?"
+    ]
+  },
+  {
+    "canonical_name": "REST API",
+    "category": "Backend",
+    "aliases": ["rest", "rest api", "restful", "restful api", "rest apis", "http apis"],
+    "resource_url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
+    "effort": "3-5 hours",
+    "learn_tip": "Focus on resource modeling, idempotency, pagination, HTTP status codes, and consistent error responses.",
+    "questions": [
+      "Which HTTP methods are idempotent, and why does that matter for retries?",
+      "How do you design pagination and error payloads for a public REST API?"
+    ]
+  },
+  {
+    "canonical_name": "GraphQL",
+    "category": "Backend",
+    "aliases": ["graphql"],
+    "resource_url": "https://graphql.org/learn/",
+    "effort": "4-7 hours",
+    "learn_tip": "Learn schema design, resolvers, DataLoader batching, and query depth protection.",
+    "questions": [
+      "What trade-offs does GraphQL introduce compared to REST APIs?",
+      "How do you avoid N+1 database calls in GraphQL resolvers?"
+    ]
+  },
+  {
+    "canonical_name": "gRPC",
+    "category": "Backend",
+    "aliases": ["grpc", "protobuf", "protocol buffers"],
+    "resource_url": "https://grpc.io/docs/",
+    "effort": "4-7 hours",
+    "learn_tip": "Define a small `.proto` contract and implement unary and streaming RPC calls.",
+    "questions": [
+      "When is gRPC preferred over REST JSON APIs?",
+      "How does Protocol Buffers handle backward-compatible schema evolution?"
+    ]
+  },
+  {
+    "canonical_name": "WebSockets",
+    "category": "Backend",
+    "aliases": ["websocket", "websockets", "socket.io"],
+    "resource_url": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API",
+    "effort": "3-5 hours",
+    "learn_tip": "Understand connection lifecycle, heartbeats, reconnection backoff, and auth during handshake.",
+    "questions": [
+      "When would you pick Server-Sent Events, polling, or WebSockets?",
+      "How do you scale WebSocket connections across multiple backend instances?"
+    ]
+  },
+  {
+    "canonical_name": "MySQL",
+    "category": "Databases",
+    "aliases": ["mysql", "mysql 8", "mariadb", "innodb"],
+    "resource_url": "https://dev.mysql.com/doc/refman/8.4/en/",
+    "effort": "4-6 hours",
+    "learn_tip": "Practice InnoDB indexing, foreign keys, transactions, utf8mb4, and EXPLAIN analysis.",
+    "questions": [
+      "How do composite B-tree indexes work in MySQL (leftmost prefix rule)?",
+      "Explain transaction isolation levels and deadlocks in InnoDB."
+    ]
+  },
+  {
+    "canonical_name": "PostgreSQL",
+    "category": "Databases",
+    "aliases": ["postgresql", "postgres", "psql"],
+    "resource_url": "https://www.postgresql.org/docs/",
+    "effort": "4-7 hours",
+    "learn_tip": "Explore JSONB indexing, CTEs, EXPLAIN ANALYZE, and connection pooling.",
+    "questions": [
+      "What are the trade-offs of storing data in JSONB vs normalized columns?",
+      "Explain MVCC and vacuuming in PostgreSQL."
+    ]
+  },
+  {
+    "canonical_name": "SQLite",
+    "category": "Databases",
+    "aliases": ["sqlite", "sqlite3"],
+    "resource_url": "https://www.sqlite.org/docs.html",
+    "effort": "2-3 hours",
+    "learn_tip": "Learn when SQLite fits well (tests, embedded apps) and its concurrency/WAL limits.",
+    "questions": [
+      "What is WAL mode in SQLite and what are SQLite's limitations for multi-writer servers?",
+      "Why do differences between SQLite and MySQL/Postgres matter in automated tests?"
+    ]
+  },
+  {
+    "canonical_name": "MongoDB",
+    "category": "Databases",
+    "aliases": ["mongodb", "mongo", "mongoose"],
+    "resource_url": "https://www.mongodb.com/docs/",
+    "effort": "4-6 hours",
+    "learn_tip": "Practice document modeling (embed vs reference), aggregation pipelines, and compound indexes.",
+    "questions": [
+      "When should you embed subdocuments vs reference another collection in MongoDB?",
+      "How do you choose between a document store and a relational database?"
+    ]
+  },
+  {
+    "canonical_name": "Redis",
+    "category": "Databases",
+    "aliases": ["redis"],
+    "resource_url": "https://redis.io/docs/latest/",
+    "effort": "3-5 hours",
+    "learn_tip": "Implement cache-aside with TTLs, atomic counters for rate limiting, and invalidation rules.",
+    "questions": [
+      "Explain the cache-aside pattern and how you handle cache invalidation safely.",
+      "Why should cached keys be user-scoped and bounded with TTLs?"
+    ]
+  },
+  {
+    "canonical_name": "SQLAlchemy",
+    "category": "Databases",
+    "aliases": ["sqlalchemy", "sql alchemy"],
+    "resource_url": "https://docs.sqlalchemy.org/",
+    "effort": "4-6 hours",
+    "learn_tip": "Master SQLAlchemy 2.0 `select()`, mapped columns, relationship loading, and session lifecycle.",
+    "questions": [
+      "What is the unit-of-work pattern in SQLAlchemy sessions?",
+      "How do you avoid lazy-loading bugs after a session closes?"
+    ]
+  },
+  {
+    "canonical_name": "Alembic",
+    "category": "Databases",
+    "aliases": ["alembic", "database migrations", "schema migrations"],
+    "resource_url": "https://alembic.sqlalchemy.org/",
+    "effort": "2-4 hours",
+    "learn_tip": "Review autogenerating, inspecting, testing, and safely rolling forward schema migrations.",
+    "questions": [
+      "Why should you always review autogenerated Alembic migrations before running them?",
+      "How do you handle a zero-downtime column rename or removal?"
+    ]
+  },
+  {
+    "canonical_name": "Elasticsearch",
+    "category": "Databases",
+    "aliases": ["elasticsearch", "elastic search", "opensearch"],
+    "resource_url": "https://www.elastic.co/guide/",
+    "effort": "5-8 hours",
+    "learn_tip": "Understand inverted indexes, analyzers, mappings, and pagination with search_after.",
+    "questions": [
+      "How does an inverted index enable fast full-text search?",
+      "What is the difference between `text` and `keyword` fields?"
+    ]
+  },
+  {
+    "canonical_name": "RabbitMQ",
+    "category": "Messaging & Async",
+    "aliases": ["rabbitmq", "rabbit mq", "amqp"],
+    "resource_url": "https://www.rabbitmq.com/docs",
+    "effort": "4-6 hours",
+    "learn_tip": "Study exchanges, durable queues, acknowledgments, dead-letter queues, and prefetch limits.",
+    "questions": [
+      "Why should worker tasks be idempotent when using at-least-once broker delivery?",
+      "What is the purpose of a dead-letter queue in RabbitMQ?"
+    ]
+  },
+  {
+    "canonical_name": "Celery",
+    "category": "Messaging & Async",
+    "aliases": ["celery", "celery worker"],
+    "resource_url": "https://docs.celeryq.dev/",
+    "effort": "4-6 hours",
+    "learn_tip": "Configure retries with backoff, time limits, `acks_late`, and idempotent DB state transitions.",
+    "questions": [
+      "Why is passing only an entity ID safer than passing full payloads in Celery messages?",
+      "How do `acks_late` and `worker_prefetch_multiplier=1` affect reliability for slow tasks?"
+    ]
+  },
+  {
+    "canonical_name": "Apache Kafka",
+    "category": "Messaging & Async",
+    "aliases": ["kafka", "apache kafka"],
+    "resource_url": "https://kafka.apache.org/documentation/",
+    "effort": "6-10 hours",
+    "learn_tip": "Learn topics, partitions, consumer groups, offsets, and retention semantics.",
+    "questions": [
+      "How do Kafka partitions and consumer groups enable horizontal scaling?",
+      "When would you choose RabbitMQ over Kafka?"
+    ]
+  },
+  {
+    "canonical_name": "Docker",
+    "category": "Cloud & DevOps",
+    "aliases": ["docker", "dockerfile", "docker compose", "docker-compose", "containers", "containerization"],
+    "resource_url": "https://docs.docker.com/get-started/",
+    "effort": "4-7 hours",
+    "learn_tip": "Write multi-stage Dockerfiles, run as non-root, use named volumes, healthchecks, and private Compose networks.",
+    "questions": [
+      "How do multi-stage Docker builds reduce image size and attack surface?",
+      "What is the difference between a bind mount and a named Docker volume?"
+    ]
+  },
+  {
+    "canonical_name": "Kubernetes",
+    "category": "Cloud & DevOps",
+    "aliases": ["kubernetes", "k8s", "helm", "kubectl"],
+    "resource_url": "https://kubernetes.io/docs/home/",
+    "effort": "10-16 hours",
+    "learn_tip": "Study pods, deployments, services, readiness/liveness probes, configmaps, and secrets.",
+    "questions": [
+      "How do liveness and readiness probes differ in Kubernetes?",
+      "When is Docker Compose on a single VM a better fit than Kubernetes?"
+    ]
+  },
+  {
+    "canonical_name": "AWS",
+    "category": "Cloud & DevOps",
+    "aliases": ["aws", "amazon web services", "ec2", "s3", "rds", "iam", "vpc", "ebs", "cloudwatch", "lambda", "aws lambda", "aws ec2"],
+    "resource_url": "https://docs.aws.amazon.com/",
+    "effort": "8-12 hours",
+    "learn_tip": "Review IAM least privilege, security groups, VPC networking, EC2 + EBS persistence, and billing alerts.",
+    "questions": [
+      "How would you lock down an EC2 instance hosting Docker Compose so only HTTPS is publicly exposed?",
+      "What charges can continue even when an EC2 instance is stopped?"
+    ]
+  },
+  {
+    "canonical_name": "Microsoft Azure",
+    "category": "Cloud & DevOps",
+    "aliases": ["azure", "microsoft azure", "aks"],
+    "resource_url": "https://learn.microsoft.com/en-us/azure/",
+    "effort": "6-10 hours",
+    "learn_tip": "Focus on RBAC, resource groups, networking, and managed compute basics.",
+    "questions": [
+      "How do Azure RBAC roles help enforce least-privilege access?",
+      "How do you monitor and cap cloud spending on a project?"
+    ]
+  },
+  {
+    "canonical_name": "Google Cloud",
+    "category": "Cloud & DevOps",
+    "aliases": ["gcp", "google cloud", "google cloud platform", "cloud run", "bigquery"],
+    "resource_url": "https://cloud.google.com/docs",
+    "effort": "6-10 hours",
+    "learn_tip": "Review IAM, Cloud Run containers, VPC firewalls, and budget alerts.",
+    "questions": [
+      "Compare running containers on Cloud Run vs a self-managed VM.",
+      "How do you manage secrets safely across cloud environments?"
+    ]
+  },
+  {
+    "canonical_name": "Linux",
+    "category": "Cloud & DevOps",
+    "aliases": ["linux", "ubuntu", "bash", "shell scripting", "ssh"],
+    "resource_url": "https://ubuntu.com/server/docs",
+    "effort": "4-6 hours",
+    "learn_tip": "Practice process inspection, file permissions, systemd/journalctl logs, SSH hardening, and basic networking tools.",
+    "questions": [
+      "How do you diagnose high memory or disk usage on a Linux server?",
+      "What basic steps harden SSH access on a cloud VM?"
+    ]
+  },
+  {
+    "canonical_name": "Nginx",
+    "category": "Cloud & DevOps",
+    "aliases": ["nginx", "reverse proxy"],
+    "resource_url": "https://nginx.org/en/docs/",
+    "effort": "3-5 hours",
+    "learn_tip": "Configure static SPA fallback (`try_files`), `/api` reverse proxying, upload limits, and TLS headers.",
+    "questions": [
+      "Why place Nginx in front of FastAPI and static React assets in production?",
+      "How does `try_files $uri /index.html` support client-side routing?"
+    ]
+  },
+  {
+    "canonical_name": "CI/CD",
+    "category": "Cloud & DevOps",
+    "aliases": ["ci/cd", "cicd", "github actions", "gitlab ci", "jenkins", "continuous integration", "continuous delivery"],
+    "resource_url": "https://docs.github.com/en/actions",
+    "effort": "3-5 hours",
+    "learn_tip": "Build a workflow that runs lint, tests, build checks, and config validation on every pull request.",
+    "questions": [
+      "What checks belong in a pull-request CI pipeline before allowing a merge?",
+      "How do you protect production deployments and secrets in GitHub Actions?"
+    ]
+  },
+  {
+    "canonical_name": "Terraform",
+    "category": "Cloud & DevOps",
+    "aliases": ["terraform", "iac", "infrastructure as code"],
+    "resource_url": "https://developer.hashicorp.com/terraform/docs",
+    "effort": "6-10 hours",
+    "learn_tip": "Practice remote state locking, variables, outputs, and reviewing `terraform plan` before apply.",
+    "questions": [
+      "Why is remote state with locking important when using Terraform?",
+      "How do you avoid committing secrets to Terraform code or state?"
+    ]
+  },
+  {
+    "canonical_name": "Git",
+    "category": "Cloud & DevOps",
+    "aliases": ["git", "github", "gitlab", "bitbucket", "version control"],
+    "resource_url": "https://git-scm.com/doc",
+    "effort": "2-4 hours",
+    "learn_tip": "Practice feature branching, clean commit messages, interactive rebase on local branches, and conflict resolution.",
+    "questions": [
+      "Compare `git merge` vs `git rebase` and when to avoid rebasing shared branches.",
+      "How would you recover from committing a secret to a Git repository?"
+    ]
+  },
+  {
+    "canonical_name": "Prometheus",
+    "category": "Observability",
+    "aliases": ["prometheus", "grafana", "metrics", "observability"],
+    "resource_url": "https://prometheus.io/docs/introduction/overview/",
+    "effort": "4-6 hours",
+    "learn_tip": "Instrument request latency, error rates, and queue depth counters/histograms.",
+    "questions": [
+      "Explain the four golden signals for monitoring a web service.",
+      "When would you use a Counter vs a Gauge vs a Histogram?"
+    ]
+  },
+  {
+    "canonical_name": "Machine Learning",
+    "category": "AI & Data",
+    "aliases": ["machine learning", "ml", "predictive modeling", "supervised learning", "unsupervised learning"],
+    "resource_url": "https://scikit-learn.org/stable/user_guide.html",
+    "effort": "8-14 hours",
+    "learn_tip": "Focus on train/validation splits, leakage prevention, baseline models, and honest metric reporting.",
+    "questions": [
+      "How do you detect and prevent data leakage in a machine learning pipeline?",
+      "Why should you compare against a simple baseline before deploying a complex model?"
+    ]
+  },
+  {
+    "canonical_name": "NLP",
+    "category": "AI & Data",
+    "aliases": ["nlp", "natural language processing", "text mining", "tf-idf", "tfidf", "tokenization", "spacy"],
+    "resource_url": "https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction",
+    "effort": "6-10 hours",
+    "learn_tip": "Practice text normalization, tokenization preserving technical terms, TF-IDF cosine similarity, and evaluation sets.",
+    "questions": [
+      "How does TF-IDF work and where do bag-of-words methods fall short compared to embeddings?",
+      "How do you avoid false-positive substring matches like `Java` inside `JavaScript`?"
+    ]
+  },
+  {
+    "canonical_name": "Scikit-learn",
+    "category": "AI & Data",
+    "aliases": ["scikit-learn", "sklearn", "scikit learn"],
+    "resource_url": "https://scikit-learn.org/stable/",
+    "effort": "4-6 hours",
+    "learn_tip": "Practice `Pipeline`, `TfidfVectorizer`, `cosine_similarity`, cross-validation, and classification metrics.",
+    "questions": [
+      "Why should vectorizers and scalers be wrapped inside a scikit-learn `Pipeline`?",
+      "When would you prefer F1 score or precision/recall over raw accuracy?"
+    ]
+  },
+  {
+    "canonical_name": "PyTorch",
+    "category": "AI & Data",
+    "aliases": ["pytorch", "torch"],
+    "resource_url": "https://pytorch.org/docs/stable/",
+    "effort": "10-16 hours",
+    "learn_tip": "Review tensors, autograd, Dataset/DataLoader, CPU inference, and model evaluation mode.",
+    "questions": [
+      "Why is `model.eval()` and `torch.no_grad()` important during inference?",
+      "How do you keep memory usage bounded when serving a transformer model on CPU?"
+    ]
+  },
+  {
+    "canonical_name": "TensorFlow",
+    "category": "AI & Data",
+    "aliases": ["tensorflow", "keras"],
+    "resource_url": "https://www.tensorflow.org/guide",
+    "effort": "10-16 hours",
+    "learn_tip": "Practice building sequential/functional models, callbacks, and reproducible evaluation pipelines.",
+    "questions": [
+      "How do callbacks like EarlyStopping help prevent overfitting?",
+      "What are the trade-offs between Keras/TensorFlow and PyTorch?"
+    ]
+  },
+  {
+    "canonical_name": "Sentence Transformers",
+    "category": "AI & Data",
+    "aliases": ["sentence transformers", "sentence-transformers", "embeddings", "semantic search", "vector embeddings", "hugging face", "huggingface"],
+    "resource_url": "https://www.sbert.net/",
+    "effort": "4-6 hours",
+    "learn_tip": "Learn chunking long texts, normalizing embeddings, cosine similarity, and CPU latency/RAM benchmarking.",
+    "questions": [
+      "Why is chunking required when embedding long resumes or job descriptions?",
+      "How do you evaluate whether semantic similarity improves matching quality over TF-IDF?"
+    ]
+  },
+  {
+    "canonical_name": "Pandas",
+    "category": "AI & Data",
+    "aliases": ["pandas", "dataframes"],
+    "resource_url": "https://pandas.pydata.org/docs/",
+    "effort": "4-6 hours",
+    "learn_tip": "Practice groupby, merge, handling missing values, and vectorized operations.",
+    "questions": [
+      "Why are vectorized Pandas operations much faster than iterating with `iterrows()`?",
+      "How do you validate schema and null rates when ingesting CSV datasets?"
+    ]
+  },
+  {
+    "canonical_name": "NumPy",
+    "category": "AI & Data",
+    "aliases": ["numpy"],
+    "resource_url": "https://numpy.org/doc/",
+    "effort": "3-5 hours",
+    "learn_tip": "Review array broadcasting, vector norms, dot products, and numeric dtypes.",
+    "questions": [
+      "Explain broadcasting in NumPy with an example.",
+      "How do you compute cosine similarity between two NumPy vectors safely (avoiding division by zero)?"
+    ]
+  },
+  {
+    "canonical_name": "Data Visualization",
+    "category": "AI & Data",
+    "aliases": ["data visualization", "tableau", "power bi", "powerbi", "matplotlib", "seaborn", "recharts", "d3.js"],
+    "resource_url": "https://recharts.org/en-US/",
+    "effort": "3-5 hours",
+    "learn_tip": "Focus on choosing honest chart types, readable labels, empty states, and accessible color contrast.",
+    "questions": [
+      "How do you choose between a bar chart, line chart, and pie chart for product analytics?",
+      "What makes a dashboard metric misleading if its denominator or time window is omitted?"
+    ]
+  },
+  {
+    "canonical_name": "Apache Spark",
+    "category": "AI & Data",
+    "aliases": ["spark", "pyspark", "apache spark"],
+    "resource_url": "https://spark.apache.org/docs/latest/",
+    "effort": "8-12 hours",
+    "learn_tip": "Understand transformations vs actions, shuffles, partitioning, and Parquet storage.",
+    "questions": [
+      "Why are wide transformations (shuffles) expensive in Spark?",
+      "When is Pandas/SQL sufficient compared to Apache Spark?"
+    ]
+  },
+  {
+    "canonical_name": "LLM Integration",
+    "category": "AI & Data",
+    "aliases": ["llm", "llms", "rag", "retrieval augmented generation", "prompt engineering", "openai api", "langchain"],
+    "resource_url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+    "effort": "5-8 hours",
+    "learn_tip": "Study prompt injection defense, grounded citations, cost guardrails, and graceful fallbacks when LLMs are disabled.",
+    "questions": [
+      "How do you treat untrusted user documents (like resumes) to prevent prompt injection?",
+      "How do you prevent an AI career assistant from hallucinating qualifications or links?"
+    ]
+  },
+  {
+    "canonical_name": "Automated Testing",
+    "category": "Quality & Testing",
+    "aliases": ["testing", "unit testing", "integration testing", "pytest", "jest", "vitest", "mocha", "junit", "tdd"],
+    "resource_url": "https://docs.pytest.org/",
+    "effort": "4-6 hours",
+    "learn_tip": "Write fast isolated unit tests, API integration tests on disposable DBs, and edge-case tests for failure paths.",
+    "questions": [
+      "How do you structure fixtures so database tests stay isolated and repeatable?",
+      "Compare unit, integration, and end-to-end tests in terms of cost and confidence."
+    ]
+  },
+  {
+    "canonical_name": "Playwright",
+    "category": "Quality & Testing",
+    "aliases": ["playwright", "cypress", "selenium", "e2e testing", "end-to-end testing"],
+    "resource_url": "https://playwright.dev/docs/intro",
+    "effort": "4-6 hours",
+    "learn_tip": "Automate a core user journey smoke test using accessible role locators and reliable assertions.",
+    "questions": [
+      "How do you keep E2E browser tests from becoming flaky?",
+      "Why are accessible role selectors preferred over brittle CSS paths?"
+    ]
+  },
+  {
+    "canonical_name": "Authentication & Security",
+    "category": "Security",
+    "aliases": ["jwt", "oauth", "oauth2", "oidc", "argon2", "bcrypt", "authentication", "authorization", "rbac", "security", "owasp"],
+    "resource_url": "https://owasp.org/www-project-top-ten/",
+    "effort": "4-7 hours",
+    "learn_tip": "Review Argon2id hashing, short-lived JWTs, rotating HTTP-only refresh tokens, CSRF defense, and ownership checks.",
+    "questions": [
+      "Why store refresh tokens hashed in the database instead of plaintext?",
+      "What is the difference between authentication (401) and authorization (403/404)?"
+    ]
+  },
+  {
+    "canonical_name": "System Design",
+    "category": "Architecture",
+    "aliases": ["system design", "distributed systems", "microservices", "modular monolith", "scalability", "caching"],
+    "resource_url": "https://12factor.net/",
+    "effort": "6-10 hours",
+    "learn_tip": "Practice explaining trade-offs between modular monoliths and microservices, async queues, and bottlenecks.",
+    "questions": [
+      "Why start with a modular monolith + background worker instead of many microservices?",
+      "Walk through how to keep an API responsive when analysis jobs take several seconds."
+    ]
+  },
+  {
+    "canonical_name": "Agile & Collaboration",
+    "category": "Practices",
+    "aliases": ["agile", "scrum", "kanban", "code review", "technical writing", "documentation", "problem solving", "communication", "stakeholder management"],
+    "resource_url": "https://www.atlassian.com/agile",
+    "effort": "2-4 hours",
+    "learn_tip": "Prepare concrete STAR examples from real projects showing communication, trade-offs, and review collaboration.",
+    "questions": [
+      "Tell me about a time a code review or design discussion changed your approach.",
+      "How do you prioritize tasks when a deadline is tight and requirements shift?"
+    ]
+  },
+  {
+    "canonical_name": "Pydantic",
+    "category": "Backend",
+    "aliases": ["pydantic", "data validation"],
+    "resource_url": "https://docs.pydantic.dev/latest/",
+    "effort": "2-4 hours",
+    "learn_tip": "Use Pydantic v2 models for strict API request/response schemas and `pydantic-settings` for env validation.",
+    "questions": [
+      "Why should response schemas explicitly exclude internal fields like password hashes or file paths?",
+      "How does `pydantic-settings` help fail fast on missing production secrets?"
+    ]
+  },
+  {
+    "canonical_name": "OpenAPI",
+    "category": "Backend",
+    "aliases": ["openapi", "swagger", "api documentation"],
+    "resource_url": "https://swagger.io/specification/",
+    "effort": "1-3 hours",
+    "learn_tip": "Document status codes, request examples, and auth requirements; restrict public `/docs` in production if needed.",
+    "questions": [
+      "What are the benefits of generating OpenAPI specs directly from typed backend schemas?",
+      "When might you disable public Swagger UI in production?"
+    ]
+  },
+  {
+    "canonical_name": "Microservices",
+    "category": "Architecture",
+    "aliases": ["microservices", "event-driven architecture", "event driven"],
+    "resource_url": "https://martinfowler.com/articles/microservices.html",
+    "effort": "4-6 hours",
+    "learn_tip": "Understand service boundaries, eventual consistency, retries, and idempotency keys.",
+    "questions": [
+      "How do you maintain data consistency across async workflows without distributed transactions?",
+      "What operational costs do microservices introduce?"
+    ]
+  },
+  {
+    "canonical_name": "PowerShell",
+    "category": "Cloud & DevOps",
+    "aliases": ["powershell"],
+    "resource_url": "https://learn.microsoft.com/en-us/powershell/",
+    "effort": "2-4 hours",
+    "learn_tip": "Practice safe scripting without exposing secrets in console output or logs.",
+    "questions": [
+      "How do you handle exit codes and errors reliably in automation scripts?",
+      "Why should credentials be passed via env/secret stores rather than command arguments?"
+    ]
+  },
+  {
+    "canonical_name": "Excel",
+    "category": "AI & Data",
+    "aliases": ["excel", "microsoft excel", "spreadsheets", "pivot tables"],
+    "resource_url": "https://support.microsoft.com/en-us/excel",
+    "effort": "2-4 hours",
+    "learn_tip": "Practice pivot tables, lookup formulas (`XLOOKUP`/`INDEX-MATCH`), and data validation.",
+    "questions": [
+      "When would you move an analysis workflow from Excel to SQL or Python?",
+      "How do you audit formulas and catch silent errors in a spreadsheet model?"
+    ]
+  },
+  {
+    "canonical_name": "Statistics",
+    "category": "AI & Data",
+    "aliases": ["statistics", "statistical analysis", "a/b testing", "hypothesis testing", "probability"],
+    "resource_url": "https://docs.scipy.org/doc/scipy/tutorial/stats.html",
+    "effort": "5-8 hours",
+    "learn_tip": "Review distributions, confidence intervals, p-values, sample size planning, and correlation vs causation.",
+    "questions": [
+      "Explain the difference between statistical significance and practical significance.",
+      "What pitfalls can invalidate an A/B test result?"
+    ]
+  },
+  {
+    "canonical_name": "ETL",
+    "category": "AI & Data",
+    "aliases": ["etl", "elt", "data pipelines", "data engineering", "airflow", "apache airflow", "dbt"],
+    "resource_url": "https://airflow.apache.org/docs/",
+    "effort": "6-10 hours",
+    "learn_tip": "Design idempotent batch pipelines with schema checks, retries, and backfill support.",
+    "questions": [
+      "How do you make a data pipeline idempotent so rerunning a failed day does not duplicate rows?",
+      "Compare ETL and ELT trade-offs for modern analytics warehouses."
+    ]
+  },
+  {
+    "canonical_name": "Web Accessibility",
+    "category": "Frontend",
+    "aliases": ["accessibility", "a11y", "wcag", "aria"],
+    "resource_url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+    "effort": "2-4 hours",
+    "learn_tip": "Audit keyboard tab order, visible focus outlines, form labels, and color contrast ratios.",
+    "questions": [
+      "What are the most common accessibility bugs you check for in a React UI?",
+      "Why should interactive actions use `<button>` rather than clickable `<div>` elements?"
+    ]
+  },
+  {
+    "canonical_name": "Performance Optimization",
+    "category": "Architecture",
+    "aliases": ["performance optimization", "profiling", "load testing", "latency optimization"],
+    "resource_url": "https://web.dev/learn/performance",
+    "effort": "3-6 hours",
+    "learn_tip": "Measure first with profiling/EXPLAIN/DevTools before optimizing, then record before/after metrics.",
+    "questions": [
+      "Walk through how you would investigate a slow API endpoint end-to-end.",
+      "How do you avoid premature optimization while still designing scalable paths?"
+    ]
+  }
+]
